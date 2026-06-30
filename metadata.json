@@ -1,0 +1,6 @@
+{
+  "name": "VaultAI",
+  "description": "A minimalist monochrome productivity vault and calendar app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
